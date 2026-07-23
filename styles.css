@@ -44,3 +44,12 @@ button {
 button:hover {
     background-color: #1d4ed8;
 }
+
+.features {
+    margin: 25px 0 ;
+    text-align: left;
+}
+
+.features h2 { 
+ color:#1f2937;
+}
